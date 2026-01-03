@@ -1,0 +1,62 @@
+{
+  "name": "00zalobot",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "749dd70d-4093-4403-baad-34348117ba1c",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        -32,
+        160
+      ],
+      "id": "51158f05-e532-42c8-92b9-6cec2f22c5fd",
+      "name": "Webhook",
+      "webhookId": "749dd70d-4093-4403-baad-34348117ba1c"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://bot-api.zaloplatforms.com/bot2205133194648414848:YGYjPWSDupGRAYlkBEPctPizuMBsLGYRwlbRImXsWGPwSeMQVEJoPDMqFyBZeAzJ/setWebhook",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "url",
+              "value": "https://anhlaptrinhpyan.app.n8n.cloud/webhook-test/749dd70d-4093-4403-baad-34348117ba1c"
+            },
+            {
+              "name": "secret_token",
+              "value": "abc1222432422"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        -32,
+        -80
+      ],
+      "id": "11311715-9648-466f-8e41-9cbac67c0a0d",
+      "name": "HTTP Request"
+    }
+  ],
+  "pinData": {},
+  "connections": {},
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "availableInMCP": false
+  },
+  "versionId": "2c767dd0-05c1-45ab-a1e2-ee7c80ec7d3a",
+  "meta": {
+    "instanceId": "9afe67c5c4700f465bf756215b5e5e959b7e37136df48464de5e08eb43e7b2cb"
+  },
+  "id": "1KqArmYWAEomdL1T",
+  "tags": []
+}
